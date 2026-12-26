@@ -260,7 +260,7 @@ def draw():
     # big serving pot centre-left with steam
     c.ellipse(160, 388, 44, 18, (60, 60, 64))
     c.ellipse(160, 382, 40, 15, (255, 240, 200))
-    c.rect(116, 386, 204, 394, (60, 60, 64))
+    c.rect(116, 386, 204, 394, (60, 60, 64))  # pot rim band
     c.line(112, 382, 96, 366, (60, 60, 64), 4)
     c.line(208, 382, 224, 366, (60, 60, 64), 4)
     # chef arm reaching to the pot (one arm in front of torso)
